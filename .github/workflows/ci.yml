@@ -116,7 +116,7 @@ jobs:
 
   linux:
     name: Linux
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     env:
       # Wails builds against GTK 4 and WebKitGTK 6 unless the gtk3 tag
       # selects GTK 3 and WebKitGTK 4.1, the only WebKitGTK ubuntu-22.04
