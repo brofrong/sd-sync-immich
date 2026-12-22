@@ -147,7 +147,7 @@ jobs:
     name: Linux
     # Its glibc (2.35) is the oldest the AppImage runs with; it has
     # WebKitGTK 4.1 (GTK 3), which the gtk3 build tag selects.
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v7
