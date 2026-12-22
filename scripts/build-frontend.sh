@@ -11,7 +11,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-wails3="${WAILS3:-go run github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0-beta.34}"
+wails3="${WAILS3:-go run github.com/wailsapp/wails/v3/cmd/wails3@v3.1.0}"
 
 cd "$root/frontend"
 npm ci --no-audit --no-fund
