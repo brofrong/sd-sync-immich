@@ -1,6 +1,6 @@
 # The statistics server (cmd/sd-sync-telemetry). Built from the repository
 # root: docker build -f build/telemetry/Dockerfile .
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 COPY cmd/sd-sync-telemetry cmd/sd-sync-telemetry
