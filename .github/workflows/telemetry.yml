@@ -51,7 +51,7 @@ jobs:
 
       # Built on every push; pushed only from main.
       - name: Build and push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: build/telemetry/Dockerfile
