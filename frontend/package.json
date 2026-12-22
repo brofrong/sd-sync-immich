@@ -8,18 +8,19 @@
     "build": "vite build --mode production && touch dist/.gitkeep",
     "build:dev": "vite build --minify false --mode development && touch dist/.gitkeep",
     "preview": "vite preview",
-    "check": "bun check --no-script && svelte-check --tsconfig ./tsconfig.json"
+    "check": "bun check --no-script --runExternalCode && svelte-check --tsconfig ./tsconfig.json"
   },
   "dependencies": {
     "@wailsio/runtime": "3.0.0-beta.34"
   },
   "devDependencies": {
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "@tsconfig/svelte": "^5.0.8",
     "svelte": "^5.46.4",
     "svelte-check": "^4.4.8",
     "tslib": "^2.6.2",
-    "typescript": "^5.2.2",
+    "typescript": "^7.0.2",
     "vite": "^8.0.5"
   }
 }
