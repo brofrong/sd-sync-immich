@@ -1,4 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>brofrong/renovate-config"]
+  "extends": ["github>brofrong/renovate-config"],
+  "packageRules": [
+    {
+      "description": "The Linux build stays on ubuntu-22.04: its glibc (2.35) is the oldest the AppImage runs with, and it has WebKitGTK 4.1 for the gtk3 build tag.",
+      "matchDatasources": ["github-runners"],
+      "matchPackageNames": ["ubuntu"],
+      "enabled": false
+    }
+  ]
 }
